@@ -1,5 +1,6 @@
 import sqlite3
-from datetime import date, datetime
+from datetime import date
+from .clock import utc_now
 
 from .models import Shipment
 
@@ -36,7 +37,7 @@ def search_by_customer(conn: sqlite3.Connection, customer: str) -> list[Shipment
 def update_status(conn: sqlite3.Connection, shipment_id: str, status: str) -> bool:
     if status not in VALID_STATUSES:
         raise ValueError(f"unknown status: {status}")
-    stamp = datetime.utcnow().isoformat(timespec="seconds")
+    stamp = utc_now().isoformat(timespec="seconds")
     cur = conn.execute(
         "UPDATE shipments SET status = ?, updated_at = ? WHERE id = ?",
         (status, stamp, shipment_id),
