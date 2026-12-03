@@ -23,3 +23,7 @@ def test_default_now_is_used():
 def test_unknown_service():
     with pytest.raises(ValueError):
         eta.estimate_delivery("drone", 1, 1)
+
+def test_default_now_is_timezone_aware():
+    assert eta.estimate_delivery("express", 1, 1).tzinfo is not None
+
