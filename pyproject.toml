@@ -1,0 +1,22 @@
+[project]
+name = "harborline-shipments"
+version = "0.2.0"
+description = "Shipment tracking and rate quotes for Harborline Freight (fictional sample data)"
+requires-python = ">=3.11"
+dependencies = ["Flask", "Werkzeug"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["shipments"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Deprecations raised from our own code are treated as errors.
+filterwarnings = ["error::DeprecationWarning:shipments.*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

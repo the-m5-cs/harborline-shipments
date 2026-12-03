@@ -1,0 +1,241 @@
+id,customer,origin_zone,dest_zone,weight_kg,service,status,shipped_on
+HLF-100001,Quarry Hill Books,2,1,50.5,ground,in_transit,2026-09-14
+HLF-100002,Quarry Hill Books,2,7,2.5,ground,delivered,2026-11-04
+HLF-100003,Lumen Street Lighting,1,4,48.8,express,delivered,2026-09-29
+HLF-100004,Juniper Lane Bakery,5,1,51.7,ground,delivered,2026-10-14
+HLF-100005,Northgate Pet Co,3,4,65.1,ground,in_transit,2026-10-19
+HLF-100006,Cedar & Pine Supply,6,6,41.2,express,delivered,2026-11-08
+HLF-100007,Cedar & Pine Supply,7,2,37.7,express,delivered,2026-11-13
+HLF-100008,Moss Hollow Ceramics,2,1,45.1,express,in_transit,2026-09-30
+HLF-100009,Cedar & Pine Supply,7,5,31.0,express,in_transit,2026-10-18
+HLF-100010,Saltmarsh Coffee Roasters,4,5,47.8,express,in_transit,2026-11-17
+HLF-100011,Quarry Hill Books,3,4,11.4,ground,delivered,2026-10-12
+HLF-100012,Bluefin Outfitters,4,1,54.8,ground,in_transit,2026-09-28
+HLF-100013,Lumen Street Lighting,6,4,44.7,ground,delivered,2026-09-19
+HLF-100014,Northgate Pet Co,3,4,50.7,ground,delivered,2026-11-14
+HLF-100015,Tidewater Marine Parts,6,4,67.8,ground,exception,2026-09-12
+HLF-100016,Bluefin Outfitters,2,3,42.8,express,delivered,2026-11-16
+HLF-100017,Cedar & Pine Supply,7,7,40.6,ground,delivered,2026-11-10
+HLF-100018,Bluefin Outfitters,2,5,52.3,ground,delivered,2026-10-26
+HLF-100019,Kestrel Bike Works,8,1,64.9,express,delivered,2026-11-04
+HLF-100020,Kestrel Bike Works,2,5,57.3,ground,delivered,2026-09-20
+HLF-100021,Saltmarsh Coffee Roasters,3,1,40.8,ground,in_transit,2026-10-17
+HLF-100022,Northgate Pet Co,4,1,16.6,ground,in_transit,2026-09-11
+HLF-100023,Redwing Apparel,8,2,66.5,ground,in_transit,2026-09-17
+HLF-100024,Quarry Hill Books,8,3,18.2,express,delivered,2026-09-28
+HLF-100025,Ironbark Tools,4,5,27.3,express,delivered,2026-10-27
+HLF-100026,Ironbark Tools,8,2,17.1,ground,booked,2026-11-15
+HLF-100027,Ironbark Tools,4,4,0.8,express,booked,2026-09-30
+HLF-100028,Cedar & Pine Supply,1,6,5.1,ground,exception,2026-09-28
+HLF-100029,Ironbark Tools,3,8,16.8,ground,delivered,2026-09-25
+HLF-100030,Cedar & Pine Supply,2,7,24.3,ground,booked,2026-09-13
+HLF-100031,Bluefin Outfitters,7,6,54.5,ground,delivered,2026-09-25
+HLF-100032,Ironbark Tools,8,3,28.9,ground,delivered,2026-09-10
+HLF-100033,Juniper Lane Bakery,2,1,44.5,ground,booked,2026-09-12
+HLF-100034,Moss Hollow Ceramics,3,7,33.2,ground,delivered,2026-09-08
+HLF-100035,Kestrel Bike Works,7,1,67.0,ground,delivered,2026-10-07
+HLF-100036,Tidewater Marine Parts,8,3,13.2,ground,booked,2026-11-14
+HLF-100037,Redwing Apparel,1,6,4.2,ground,in_transit,2026-09-08
+HLF-100038,Ironbark Tools,2,3,4.9,ground,delivered,2026-10-22
+HLF-100039,Cedar & Pine Supply,4,1,42.2,ground,delivered,2026-10-04
+HLF-100040,Moss Hollow Ceramics,6,4,18.3,ground,delivered,2026-10-29
+HLF-100041,Saltmarsh Coffee Roasters,2,1,31.3,overnight,in_transit,2026-09-10
+HLF-100042,Ironbark Tools,4,5,9.3,ground,in_transit,2026-10-02
+HLF-100043,Saltmarsh Coffee Roasters,5,3,30.0,ground,delivered,2026-11-18
+HLF-100044,Quarry Hill Books,1,5,63.4,ground,in_transit,2026-10-04
+HLF-100045,Cedar & Pine Supply,2,3,18.7,express,delivered,2026-09-27
+HLF-100046,Quarry Hill Books,5,8,17.3,overnight,booked,2026-09-12
+HLF-100047,Quarry Hill Books,7,5,3.3,ground,in_transit,2026-10-04
+HLF-100048,Kestrel Bike Works,8,7,38.3,ground,in_transit,2026-11-09
+HLF-100049,Bluefin Outfitters,6,3,29.4,ground,delivered,2026-09-06
+HLF-100050,Saltmarsh Coffee Roasters,4,4,45.5,ground,delivered,2026-11-19
+HLF-100051,Redwing Apparel,3,4,58.8,overnight,in_transit,2026-10-23
+HLF-100052,Bluefin Outfitters,3,6,53.3,ground,delivered,2026-10-05
+HLF-100053,Kestrel Bike Works,2,7,59.3,express,delivered,2026-09-26
+HLF-100054,Juniper Lane Bakery,6,5,55.9,express,delivered,2026-09-04
+HLF-100055,Quarry Hill Books,4,7,22.5,express,delivered,2026-10-15
+HLF-100056,Quarry Hill Books,7,6,63.9,ground,delivered,2026-09-23
+HLF-100057,Lumen Street Lighting,5,1,7.6,ground,delivered,2026-10-26
+HLF-100058,Lumen Street Lighting,2,7,61.2,ground,booked,2026-10-26
+HLF-100059,Bluefin Outfitters,4,6,29.5,overnight,delivered,2026-11-19
+HLF-100060,Saltmarsh Coffee Roasters,2,5,34.6,express,delivered,2026-10-22
+HLF-100061,Redwing Apparel,5,3,13.3,express,delivered,2026-09-23
+HLF-100062,Lumen Street Lighting,5,7,37.4,ground,delivered,2026-09-27
+HLF-100063,Tidewater Marine Parts,6,8,30.2,express,exception,2026-09-22
+HLF-100064,Quarry Hill Books,2,5,35.2,express,delivered,2026-09-12
+HLF-100065,Moss Hollow Ceramics,5,4,54.9,ground,booked,2026-10-02
+HLF-100066,Juniper Lane Bakery,2,8,28.4,express,delivered,2026-10-20
+HLF-100067,Juniper Lane Bakery,7,4,10.3,express,in_transit,2026-10-25
+HLF-100068,Moss Hollow Ceramics,3,8,3.7,ground,in_transit,2026-10-29
+HLF-100069,Kestrel Bike Works,8,6,64.6,express,delivered,2026-11-10
+HLF-100070,Juniper Lane Bakery,3,8,30.8,express,delivered,2026-11-06
+HLF-100071,Juniper Lane Bakery,4,5,30.1,express,delivered,2026-10-05
+HLF-100072,Saltmarsh Coffee Roasters,6,2,9.7,ground,in_transit,2026-09-28
+HLF-100073,Cedar & Pine Supply,7,7,22.7,ground,booked,2026-09-27
+HLF-100074,Tidewater Marine Parts,7,1,58.3,express,delivered,2026-11-01
+HLF-100075,Bluefin Outfitters,6,5,51.3,express,delivered,2026-11-08
+HLF-100076,Redwing Apparel,4,8,15.2,ground,booked,2026-10-20
+HLF-100077,Saltmarsh Coffee Roasters,7,3,57.2,overnight,booked,2026-10-21
+HLF-100078,Lumen Street Lighting,1,2,43.8,ground,delivered,2026-09-24
+HLF-100079,Bluefin Outfitters,5,7,22.5,ground,delivered,2026-10-19
+HLF-100080,Northgate Pet Co,7,5,56.8,ground,booked,2026-10-15
+HLF-100081,Moss Hollow Ceramics,2,1,51.4,overnight,delivered,2026-09-03
+HLF-100082,Lumen Street Lighting,3,4,8.8,express,delivered,2026-10-30
+HLF-100083,Redwing Apparel,5,6,11.7,express,in_transit,2026-09-21
+HLF-100084,Northgate Pet Co,2,1,63.2,ground,delivered,2026-10-21
+HLF-100085,Redwing Apparel,4,2,40.4,express,delivered,2026-09-14
+HLF-100086,Redwing Apparel,5,2,54.2,ground,booked,2026-10-15
+HLF-100087,Ironbark Tools,7,6,5.0,express,booked,2026-10-24
+HLF-100088,Juniper Lane Bakery,2,7,65.3,express,delivered,2026-09-20
+HLF-100089,Tidewater Marine Parts,3,5,42.0,overnight,exception,2026-10-30
+HLF-100090,Tidewater Marine Parts,5,6,58.0,express,in_transit,2026-10-06
+HLF-100091,Juniper Lane Bakery,4,8,38.9,express,delivered,2026-09-04
+HLF-100092,Juniper Lane Bakery,6,3,33.3,ground,delivered,2026-10-14
+HLF-100093,Northgate Pet Co,5,1,35.3,ground,delivered,2026-10-23
+HLF-100094,Juniper Lane Bakery,4,8,44.0,ground,booked,2026-09-12
+HLF-100095,Northgate Pet Co,4,7,47.1,ground,delivered,2026-10-31
+HLF-100096,Ironbark Tools,6,7,67.8,ground,delivered,2026-10-29
+HLF-100097,Northgate Pet Co,5,5,15.9,express,delivered,2026-09-16
+HLF-100098,Redwing Apparel,3,4,14.9,ground,delivered,2026-09-13
+HLF-100099,Moss Hollow Ceramics,5,4,24.7,ground,in_transit,2026-10-06
+HLF-100100,Bluefin Outfitters,1,5,47.5,ground,exception,2026-09-14
+HLF-100101,Bluefin Outfitters,5,8,32.7,ground,booked,2026-10-03
+HLF-100102,Juniper Lane Bakery,2,2,27.4,ground,booked,2026-09-20
+HLF-100103,Kestrel Bike Works,5,2,67.6,ground,delivered,2026-11-17
+HLF-100104,Lumen Street Lighting,4,7,30.8,ground,delivered,2026-10-10
+HLF-100105,Lumen Street Lighting,1,2,64.5,ground,delivered,2026-10-04
+HLF-100106,Quarry Hill Books,2,3,16.5,ground,in_transit,2026-09-01
+HLF-100107,Tidewater Marine Parts,8,8,20.0,ground,delivered,2026-10-29
+HLF-100108,Cedar & Pine Supply,4,5,53.6,express,delivered,2026-10-25
+HLF-100109,Cedar & Pine Supply,4,3,61.8,express,in_transit,2026-09-08
+HLF-100110,Kestrel Bike Works,5,5,30.0,ground,delivered,2026-10-22
+HLF-100111,Northgate Pet Co,8,8,5.7,ground,delivered,2026-10-12
+HLF-100112,Lumen Street Lighting,5,1,6.5,overnight,booked,2026-10-05
+HLF-100113,Lumen Street Lighting,1,3,32.2,express,delivered,2026-09-24
+HLF-100114,Lumen Street Lighting,7,8,65.9,ground,delivered,2026-10-13
+HLF-100115,Saltmarsh Coffee Roasters,2,3,22.6,express,delivered,2026-10-22
+HLF-100116,Ironbark Tools,1,8,6.3,ground,in_transit,2026-10-22
+HLF-100117,Ironbark Tools,1,8,28.3,ground,delivered,2026-11-19
+HLF-100118,Juniper Lane Bakery,8,1,14.1,ground,delivered,2026-10-27
+HLF-100119,Redwing Apparel,8,2,2.3,express,delivered,2026-09-21
+HLF-100120,Northgate Pet Co,1,7,6.6,overnight,in_transit,2026-10-30
+HLF-100121,Cedar & Pine Supply,3,8,63.4,ground,delivered,2026-10-24
+HLF-100122,Juniper Lane Bakery,8,4,31.2,ground,delivered,2026-11-16
+HLF-100123,Ironbark Tools,3,2,19.0,express,delivered,2026-10-14
+HLF-100124,Ironbark Tools,5,1,19.4,ground,exception,2026-09-20
+HLF-100125,Juniper Lane Bakery,8,6,22.8,express,delivered,2026-10-29
+HLF-100126,Saltmarsh Coffee Roasters,4,4,39.0,ground,delivered,2026-09-06
+HLF-100127,Saltmarsh Coffee Roasters,8,7,26.4,express,in_transit,2026-11-03
+HLF-100128,Bluefin Outfitters,3,6,59.2,express,delivered,2026-09-13
+HLF-100129,Ironbark Tools,8,1,49.2,ground,in_transit,2026-09-10
+HLF-100130,Juniper Lane Bakery,5,6,42.5,ground,in_transit,2026-10-13
+HLF-100131,Quarry Hill Books,7,6,42.7,express,exception,2026-11-09
+HLF-100132,Bluefin Outfitters,2,4,43.0,overnight,delivered,2026-09-12
+HLF-100133,Tidewater Marine Parts,2,2,30.3,express,booked,2026-09-06
+HLF-100134,Saltmarsh Coffee Roasters,1,5,24.6,ground,delivered,2026-11-07
+HLF-100135,Tidewater Marine Parts,3,3,12.2,express,delivered,2026-11-19
+HLF-100136,Quarry Hill Books,4,8,62.1,ground,delivered,2026-10-03
+HLF-100137,Juniper Lane Bakery,5,1,61.2,ground,delivered,2026-11-09
+HLF-100138,Kestrel Bike Works,2,8,64.3,overnight,delivered,2026-10-25
+HLF-100139,Redwing Apparel,5,8,57.5,ground,delivered,2026-11-01
+HLF-100140,Cedar & Pine Supply,4,7,39.0,ground,delivered,2026-09-03
+HLF-100141,Quarry Hill Books,7,5,0.8,express,booked,2026-11-17
+HLF-100142,Redwing Apparel,8,5,52.8,ground,delivered,2026-09-29
+HLF-100143,Quarry Hill Books,4,5,46.2,express,in_transit,2026-11-20
+HLF-100144,Cedar & Pine Supply,1,5,53.7,ground,delivered,2026-09-17
+HLF-100145,Cedar & Pine Supply,5,6,50.9,ground,in_transit,2026-11-09
+HLF-100146,Saltmarsh Coffee Roasters,5,3,17.7,express,exception,2026-10-08
+HLF-100147,Redwing Apparel,6,2,32.0,ground,delivered,2026-10-21
+HLF-100148,Ironbark Tools,6,2,53.8,ground,in_transit,2026-10-29
+HLF-100149,Saltmarsh Coffee Roasters,5,7,56.0,overnight,in_transit,2026-09-30
+HLF-100150,Juniper Lane Bakery,1,6,62.3,ground,in_transit,2026-10-30
+HLF-100151,Redwing Apparel,5,7,8.2,ground,booked,2026-10-09
+HLF-100152,Juniper Lane Bakery,2,2,16.2,ground,delivered,2026-10-29
+HLF-100153,Saltmarsh Coffee Roasters,7,3,60.2,express,exception,2026-11-18
+HLF-100154,Tidewater Marine Parts,5,1,47.0,ground,delivered,2026-10-01
+HLF-100155,Saltmarsh Coffee Roasters,2,6,37.2,overnight,delivered,2026-09-08
+HLF-100156,Tidewater Marine Parts,5,4,65.8,overnight,delivered,2026-09-12
+HLF-100157,Quarry Hill Books,4,1,3.7,ground,in_transit,2026-11-12
+HLF-100158,Moss Hollow Ceramics,2,4,40.0,express,delivered,2026-10-13
+HLF-100159,Kestrel Bike Works,1,5,58.4,ground,in_transit,2026-11-09
+HLF-100160,Northgate Pet Co,3,2,45.1,ground,booked,2026-10-16
+HLF-100161,Moss Hollow Ceramics,6,1,12.1,ground,delivered,2026-11-07
+HLF-100162,Cedar & Pine Supply,2,8,30.6,ground,in_transit,2026-10-28
+HLF-100163,Ironbark Tools,4,1,49.5,overnight,delivered,2026-10-29
+HLF-100164,Quarry Hill Books,1,1,67.9,express,delivered,2026-09-14
+HLF-100165,Juniper Lane Bakery,8,2,61.2,ground,in_transit,2026-09-09
+HLF-100166,Kestrel Bike Works,5,6,26.1,ground,delivered,2026-10-29
+HLF-100167,Ironbark Tools,7,2,54.0,ground,delivered,2026-10-26
+HLF-100168,Juniper Lane Bakery,4,7,23.2,ground,delivered,2026-09-13
+HLF-100169,Saltmarsh Coffee Roasters,7,6,45.3,ground,in_transit,2026-10-31
+HLF-100170,Cedar & Pine Supply,2,2,6.6,ground,delivered,2026-09-17
+HLF-100171,Ironbark Tools,1,6,45.7,ground,delivered,2026-09-07
+HLF-100172,Northgate Pet Co,5,6,7.3,ground,in_transit,2026-11-01
+HLF-100173,Moss Hollow Ceramics,2,6,57.5,ground,delivered,2026-11-13
+HLF-100174,Moss Hollow Ceramics,7,1,41.5,express,delivered,2026-09-04
+HLF-100175,Kestrel Bike Works,5,5,62.7,ground,in_transit,2026-09-19
+HLF-100176,Lumen Street Lighting,7,2,9.9,express,booked,2026-09-12
+HLF-100177,Redwing Apparel,4,7,28.7,ground,delivered,2026-10-10
+HLF-100178,Redwing Apparel,6,2,60.1,ground,booked,2026-09-11
+HLF-100179,Northgate Pet Co,8,7,33.2,ground,delivered,2026-09-28
+HLF-100180,Ironbark Tools,2,6,29.4,ground,exception,2026-11-07
+HLF-100181,Quarry Hill Books,5,1,15.2,overnight,booked,2026-09-01
+HLF-100182,Moss Hollow Ceramics,5,4,52.2,express,delivered,2026-10-12
+HLF-100183,Cedar & Pine Supply,1,8,50.9,ground,delivered,2026-11-08
+HLF-100184,Redwing Apparel,4,6,5.2,express,booked,2026-10-26
+HLF-100185,Bluefin Outfitters,8,2,58.7,ground,delivered,2026-10-24
+HLF-100186,Northgate Pet Co,2,7,1.7,ground,delivered,2026-10-17
+HLF-100187,Cedar & Pine Supply,7,2,16.8,ground,in_transit,2026-10-21
+HLF-100188,Northgate Pet Co,6,4,22.8,ground,in_transit,2026-11-07
+HLF-100189,Ironbark Tools,4,6,24.1,overnight,in_transit,2026-10-01
+HLF-100190,Cedar & Pine Supply,3,5,13.7,express,in_transit,2026-09-23
+HLF-100191,Quarry Hill Books,8,8,51.4,express,delivered,2026-11-12
+HLF-100192,Quarry Hill Books,6,6,10.5,ground,delivered,2026-11-20
+HLF-100193,Northgate Pet Co,5,1,24.1,ground,delivered,2026-10-28
+HLF-100194,Bluefin Outfitters,1,6,56.6,ground,in_transit,2026-11-18
+HLF-100195,Lumen Street Lighting,7,8,39.6,overnight,booked,2026-10-28
+HLF-100196,Lumen Street Lighting,4,6,41.3,ground,booked,2026-10-28
+HLF-100197,Cedar & Pine Supply,6,2,34.5,ground,delivered,2026-10-27
+HLF-100198,Juniper Lane Bakery,3,6,25.5,ground,delivered,2026-10-14
+HLF-100199,Quarry Hill Books,1,6,4.8,ground,delivered,2026-10-07
+HLF-100200,Northgate Pet Co,3,6,5.8,express,delivered,2026-10-10
+HLF-100201,Quarry Hill Books,7,3,40.6,overnight,delivered,2026-11-11
+HLF-100202,Tidewater Marine Parts,6,3,45.7,express,in_transit,2026-10-25
+HLF-100203,Ironbark Tools,6,1,24.8,ground,delivered,2026-10-14
+HLF-100204,Juniper Lane Bakery,4,4,68.0,ground,delivered,2026-09-13
+HLF-100205,Ironbark Tools,1,6,59.6,express,delivered,2026-09-20
+HLF-100206,Kestrel Bike Works,3,3,49.1,ground,delivered,2026-10-01
+HLF-100207,Juniper Lane Bakery,5,8,16.1,ground,exception,2026-09-25
+HLF-100208,Saltmarsh Coffee Roasters,8,8,52.4,express,delivered,2026-09-21
+HLF-100209,Moss Hollow Ceramics,3,5,3.8,ground,delivered,2026-11-10
+HLF-100210,Cedar & Pine Supply,2,5,6.0,ground,delivered,2026-11-05
+HLF-100211,Kestrel Bike Works,7,2,64.4,ground,delivered,2026-10-15
+HLF-100212,Bluefin Outfitters,7,1,27.1,ground,delivered,2026-09-11
+HLF-100213,Saltmarsh Coffee Roasters,4,1,21.9,ground,delivered,2026-09-19
+HLF-100214,Kestrel Bike Works,1,5,62.4,ground,in_transit,2026-10-31
+HLF-100215,Juniper Lane Bakery,1,2,1.6,ground,in_transit,2026-11-10
+HLF-100216,Redwing Apparel,7,2,52.8,ground,in_transit,2026-09-07
+HLF-100217,Moss Hollow Ceramics,7,8,4.6,express,exception,2026-11-16
+HLF-100218,Ironbark Tools,1,4,48.9,ground,booked,2026-11-18
+HLF-100219,Saltmarsh Coffee Roasters,4,7,13.0,express,delivered,2026-09-09
+HLF-100220,Ironbark Tools,1,7,59.4,ground,delivered,2026-10-18
+HLF-100221,Northgate Pet Co,1,6,53.7,ground,in_transit,2026-11-14
+HLF-100222,Redwing Apparel,6,3,3.3,ground,in_transit,2026-10-30
+HLF-100223,Redwing Apparel,8,3,55.2,ground,delivered,2026-09-05
+HLF-100224,Northgate Pet Co,4,1,53.9,express,delivered,2026-10-10
+HLF-100225,Ironbark Tools,7,8,17.4,express,delivered,2026-10-07
+HLF-100226,Saltmarsh Coffee Roasters,1,6,18.8,express,delivered,2026-10-22
+HLF-100227,Redwing Apparel,8,7,23.3,ground,exception,2026-10-18
+HLF-100228,Ironbark Tools,5,2,49.5,ground,in_transit,2026-11-09
+HLF-100229,Northgate Pet Co,6,2,5.7,express,delivered,2026-10-28
+HLF-100230,Lumen Street Lighting,7,3,47.0,ground,booked,2026-10-16
+HLF-100231,Lumen Street Lighting,7,5,43.6,express,booked,2026-09-10
+HLF-100232,Quarry Hill Books,7,6,35.0,express,in_transit,2026-09-04
+HLF-100233,Kestrel Bike Works,8,1,8.8,ground,delivered,2026-10-17
+HLF-100234,Tidewater Marine Parts,1,3,46.3,overnight,delivered,2026-10-27
+HLF-100235,Cedar & Pine Supply,3,6,27.2,express,delivered,2026-09-15
+HLF-100236,Bluefin Outfitters,3,8,35.4,overnight,in_transit,2026-10-04
+HLF-100237,Northgate Pet Co,8,4,67.8,ground,exception,2026-09-26
+HLF-100238,Cedar & Pine Supply,3,2,30.9,express,delivered,2026-09-12
+HLF-100239,Quarry Hill Books,6,6,48.3,ground,delivered,2026-10-09
+HLF-100240,Kestrel Bike Works,3,6,34.7,ground,delivered,2026-09-18
